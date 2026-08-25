@@ -1,0 +1,15 @@
+# Rust build artifacts
+target/
+**/target/
+
+# Probe lockfiles are intentionally NOT ignored for tlsprobe (reproducibility),
+# but the probes under research/probes/ resolve against live git deps by design.
+research/probes/*/Cargo.lock
+
+# Python
+__pycache__/
+*.pyc
+
+# Local capture output
+*.json.tmp
+fingerprints/
